@@ -1,0 +1,243 @@
+@use "include" as *;
+
+/* Default styles without media queries - Resolutions starting up from 0 to $lb-xs: 360px; */
+
+/* Resolutions starting up from $lb-xs: 360px; */
+@media screen and (min-width: $lb-xs) {
+}
+
+/* Resolutions from $lb-xs: 360px; to $lb-sm-min: 575.99px; */
+@media screen and (min-width: $lb-xs) and (max-width: $lb-sm-min) {
+}
+
+/* Resolutions starting up from $lb-sm: 576px; */
+@media screen and (min-width: $lb-sm) {
+	.heading {
+		&-1 {
+
+		}
+
+		&-2 {
+
+		}
+
+		&-2 {
+
+		}
+	}
+
+	.container {
+		
+	}
+
+	.search {
+		&__form {
+		}
+		&__input {
+			width: 25px;
+			padding: 5px 10px 5px 30px;
+			&::placeholder {
+			}
+			&:hover,
+			&:active,
+			&:focus {
+				background: url(./../assets/img/svg/search.svg) no-repeat 5px 50% /22px;
+				width: 150px;
+				padding: 5px 5px 5px 35px;
+				&::placeholder {
+				}
+			}
+		}
+	}
+
+	.hamburger-toggle {
+		&:checked ~ .nav-menu {
+			right: 0;
+			width: 360px;
+		}
+	}
+
+	.hero-section {
+
+	}
+
+	.article-heading {
+
+	}
+
+	.bottom-footer {
+		&__heading {
+			letter-spacing: 0.05em;
+			margin-bottom: 20px;
+		}
+		&__content:last-of-type {
+			margin-bottom: 10px;
+		}
+	}
+}
+
+/* Resolutions from $lb-sm: 576px; to $lb-md-min: 767.99px; */
+@media screen and (min-width: $lb-sm) and (max-width: $lb-md-min) {
+}
+
+/* Resolutions starting up from $lb-md: 768px; */
+@media screen and (min-width: $lb-md) {
+	.bottom-footer {
+		&__heading {
+			font-size: 4.8rem;
+			line-height: 1.33em;
+		}
+		&__content {
+			font-size: 1.6rem;
+		}
+		&__copyright {
+			font-size: 1.2rem;
+		}
+	}
+}
+
+/* Resolutions from $lb-md: 768px; to $lb-lg-min: 991.99px; */
+@media screen and (min-width: $lb-md) and (max-width: $lb-lg-min) {
+}
+
+/* Resolutions starting up from $lb-lg: 992px; */
+@media screen and (min-width: $lb-lg) {
+	.heading {
+		&-1 {
+
+		}
+	}
+	.top-header {
+		&__container {
+
+		}
+		&__hamburger-toggle {
+			&:checked ~ .nav-menu {
+				right: auto;
+				width: auto;
+			}
+		}
+		&__hamburger-toggle-label {
+			display: none;
+		}
+		&__nav {
+			flex-grow: 1;
+			position: static;
+		}
+		&__search {
+			order: 2;
+		}
+	}
+
+	.nav-menu {
+		gap: 28px;
+		padding: 10px 10px 10px 30px;
+		flex-direction: row;
+		position: relative;
+		right: auto;
+		top: auto;
+		width: auto;
+		background-color: transparent;
+		border: 0px none;
+		opacity: 1;
+		&__item {
+			border: none;
+		}
+		&__link {
+			font-size: 1.4rem;
+			transition: all 1.3s ease-in-out;
+			padding: 0 5px;
+			&::after {
+				content: "";
+				position: absolute;
+				bottom: 0px;
+				width: 100%;
+				height: 1px;
+				left: 48%;
+				transform: translateX(-50%);
+				background-color: $dark-color-primary;
+				opacity: 0;
+				transition: width 1s ease-in-out, opacity 0.8s ease-in-out;
+			}
+			&:hover {
+				background-color: transparent;
+				&::after {
+					opacity: 1;
+					width: 62%;
+					transition: width 0.3s ease-in-out, opacity 0.3s ease-in-out;
+				}
+			}
+		}
+	}
+
+	.search {
+		&__input {
+			width: 40px;
+			padding: 5px 30px 5px 10px;
+			background: url(./../assets/img/svg/search.svg) no-repeat right 50%;
+			background-size: 18px;
+			&:hover,
+			&:active,
+			&:focus {
+				background-size: 18px;
+				&::placeholder {
+				}
+			}
+		}
+	}
+	.main-content {
+		&__container {
+
+		}
+	}
+
+	.hero-section {
+
+		&__container {
+
+		}
+	}
+
+	.bottom-footer {
+		padding-block: 70px;
+
+		&__container {
+			justify-content: space-between;
+			flex-flow: wrap row;
+			gap: 10px 20px;
+		}
+		&__col {
+			text-align: left;
+			&.full-width-col {
+				width: 100%;
+			}
+		}
+		&__heading {
+			margin-bottom: 30px;
+		}
+		&__copyright {
+			text-align: center;
+		}
+	}
+}
+
+/* Resolutions from $lb-lg: 992px; to $lb-xl-min: 1199.99px; */
+@media screen and (min-width: $lb-lg) and (max-width: $lb-xl-min) {
+}
+
+/* Resolutions starting up from $lb-xl: 1200px; */
+@media screen and (min-width: $lb-xl) {
+
+}
+
+/* Resolutions from $lb-xl: 1200px; to $lb-xxl-min: 1399.99px; */
+@media screen and (min-width: $lb-xl) and (max-width: $lb-xxl-min) {
+}
+
+/* Resolutions starting up from $lb-xxl: 1400px; */
+@media screen and (min-width: $lb-xxl) {
+	.container {
+		max-width: $container-width-max;
+		padding-inline: 0;
+	}
+}

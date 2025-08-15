@@ -1,0 +1,71 @@
+@use "include" as *;
+
+/* Resolutions starting up from $lb-lg: 992px; */
+@media screen and (min-width: $lb-lg) {
+	.heading {
+		&-1 {
+
+		}
+	}
+	.top-header {
+		&__container {
+
+		}
+	}
+
+	.main-content {
+		&__container {
+
+		}
+	}
+
+	.hero-section {
+
+		&__container {
+
+		}
+	}
+
+	.bottom-footer {
+		padding-block: 70px;
+
+		&__container {
+			justify-content: space-between;
+			flex-flow: wrap row;
+			gap: 10px 20px;
+		}
+		&__col {
+			text-align: left;
+			&.full-width-col {
+				width: 100%;
+			}
+		}
+		&__heading {
+			margin-bottom: 30px;
+		}
+		&__copyright {
+			text-align: center;
+		}
+	}
+}
+
+/* Resolutions from $lb-lg: 992px; to $lb-xl-min: 1199.99px; */
+@media screen and (min-width: $lb-lg) and (max-width: $lb-xl-min) {
+}
+
+/* Resolutions starting up from $lb-xl: 1200px; */
+@media screen and (min-width: $lb-xl) {
+
+}
+
+/* Resolutions from $lb-xl: 1200px; to $lb-xxl-min: 1399.99px; */
+@media screen and (min-width: $lb-xl) and (max-width: $lb-xxl-min) {
+}
+
+/* Resolutions starting up from $lb-xxl: 1400px; */
+@media screen and (min-width: $lb-xxl) {
+	.container {
+		max-width: $container-width-max;
+		padding-inline: 0;
+	}
+}

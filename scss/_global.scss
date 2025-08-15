@@ -1,0 +1,162 @@
+@use "include" as *;
+
+html {
+	font-size: $font-size-html;
+}
+
+body {
+	font-family: $font-family-global;
+	background: $background-color-global;
+	font-size: $font-size-global;
+	line-height: $line-height-global;
+	font-weight: $font-weight-global;
+	font-style: normal;
+	color: $dark-color-primary;
+}
+
+.container {
+	max-width: $container-width;
+	margin: 0 auto;
+	padding-inline: 10px;
+	width: 100%;
+}
+
+a {
+	color: $links-color-primary;
+	&:hover {
+		//@extend %special-cursor;
+	}
+	&:focus {
+		outline: 2px solid #9edcde;
+	}
+}
+
+
+.heading {
+	font-family: $font-family-headings;
+	font-weight: 600;
+	color: $font-color-heading;
+	&-1 {
+		font-size: 3rem;
+		line-height: 1.66667em;
+	}
+	&-2 {
+		font-size: 2.8rem;
+		line-height: 1.286em;
+		margin-bottom: 10px;
+	}
+	&-3 {
+		font-size: 2.2rem;
+		line-height: 1.69em;
+		margin-bottom: 10px;
+	}
+}
+
+.top-header {
+	&__container {
+		min-height: 60px;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+}
+
+.logo {
+	min-width: 145px;
+	&__link {
+		color: $dark-color-primary;
+	}
+	&__img {
+		display: block;
+	}
+}
+
+
+.main-content {
+	&__container {
+
+	}
+}
+
+.hero-section {
+
+}
+
+.article-heading {
+
+}
+
+.bottom-footer {
+	padding: 50px 0px;
+	background: $light-color-secondary;
+	&__col {
+		text-align: center;
+	}
+	&__container {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: 40px;
+	}
+	&__heading {
+		margin-bottom: 20px;
+		font-size: 3.2rem;
+		letter-spacing: 0.05em;
+		font-weight: 400;
+	}
+	&__content {
+		margin-bottom: 15px;
+		font-size: 1.8rem;
+		line-height: 1.66em;
+		letter-spacing: 0.1em;
+	}
+	&__content:last-of-type {
+		margin-bottom: 0px;
+	}
+	&__link {
+		text-decoration: none;
+		color: $dark-color-primary;
+	}
+	&__social {
+	}
+	&__copyright {
+		letter-spacing: 0.1em;
+	}
+}
+
+.social {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	gap: 23px;
+	list-style: none;
+	&__item {
+	}
+	&__link {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		height: 50px;
+		width: 50px;
+		background: #efeef3;
+		border-radius: 0px;
+		color: $dark-color-secondary;
+		border: 1px solid $dark-color-secondary;
+		&:hover {
+			background-color: $dark-color-secondary;
+			color: $light-color-primary;
+		}
+	}
+	&__img {
+		width: auto;
+		height: 24px;
+	}
+	&__icon {
+		fill: $dark-color-secondary;
+	}
+
+	&__link:hover .social__icon {
+		fill: $light-color-primary;
+	}
+}

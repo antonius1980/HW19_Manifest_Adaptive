@@ -1,0 +1,55 @@
+@use "include" as *;
+
+/* Default styles without media queries - Resolutions starting up from 0 to $lb-xs: 360px; */
+
+/* Resolutions starting up from $lb-xs: 360px; */
+@media screen and (min-width: $lb-xs) {
+}
+
+/* Resolutions from $lb-xs: 360px; to $lb-sm-min: 575.99px; */
+@media screen and (min-width: $lb-xs) and (max-width: $lb-sm-min) {
+}
+
+/* Resolutions starting up from $lb-sm: 576px; */
+@media screen and (min-width: $lb-sm) {
+	.heading {
+		&-1 {
+
+		}
+
+		&-2 {
+
+		}
+
+		&-2 {
+
+		}
+	}
+
+	.container {
+		
+	}
+
+	.hero-section {
+
+	}
+
+	.article-heading {
+
+	}
+
+	.bottom-footer {
+		&__heading {
+			letter-spacing: 0.05em;
+			margin-bottom: 20px;
+		}
+		&__content:last-of-type {
+			margin-bottom: 10px;
+		}
+	}
+}
+
+/* Resolutions from $lb-sm: 576px; to $lb-md-min: 767.99px; */
+@media screen and (min-width: $lb-sm) and (max-width: $lb-md-min) {
+
+}
