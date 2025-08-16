@@ -11,7 +11,7 @@ body {
 	line-height: $line-height-global;
 	font-weight: $font-weight-global;
 	font-style: normal;
-	color: $dark-color-primary;
+	color: $dark-color-secondary;
 }
 
 .container {
@@ -37,18 +37,21 @@ a {
 	font-weight: 600;
 	color: $font-color-heading;
 	&-1 {
-		font-size: 3rem;
-		line-height: 1.66667em;
+		font-size: 1.6rem;
+		line-height: 1.5em;
+		font-weight: 400;
 	}
 	&-2 {
-		font-size: 2.8rem;
-		line-height: 1.286em;
-		margin-bottom: 10px;
+		font-size: 3.0rem;
+		line-height: 1.67em;
+		margin-bottom: 30px;
+		letter-spacing: 0.05em
 	}
 	&-3 {
-		font-size: 2.2rem;
-		line-height: 1.69em;
-		margin-bottom: 10px;
+		font-size: 2.6rem;
+		line-height: 1.66em;
+		margin-bottom: 40px;
+		letter-spacing: 0.1em
 	}
 }
 
@@ -56,33 +59,77 @@ a {
 	&__container {
 		min-height: 60px;
 		display: flex;
-		justify-content: space-between;
+		justify-content: flex-start;
 		align-items: center;
 	}
 }
 
 .logo {
-	min-width: 145px;
 	&__link {
 		color: $dark-color-primary;
+		text-decoration: none;
 	}
-	&__img {
-		display: block;
+	&__text {
+		letter-spacing: 0.5em;
 	}
 }
 
 
 .main-content {
 	&__container {
+		display: flex;
+		flex-direction: column;
+		row-gap: 70px;
+		padding-bottom: 60px;
+	}
+	&__section {
+	}
+}
 
+.content-section {
+	&__heading {
+	}
+	&__img {
+		display: block;
+		width: 100%;
+		max-width: 100%;
+		height: auto;
+	}
+	&__picture {
+		width: 100%;
+		max-width: 100%;
+		height: auto;
+		margin-bottom: 20px;
+	}
+	&__text {
+		line-height: 2em;
+		letter-spacing: 0.05em;
+		margin-bottom: 25px;
+		& + p {
+			margin-bottom: 0;
+		}
+	}
+	&:last-of-type {
+		& p {
+			letter-spacing: 0.1em;
+			& + p {
+
+			}
+			&:last-of-type {
+				margin-bottom: 0;
+			}
+		}
 	}
 }
 
 .hero-section {
-
-}
-
-.article-heading {
+	&__heading-2 {
+	}
+	&__heading-3 {
+	}
+	&__picture {
+		margin-bottom: 0px;
+	}
 
 }
 

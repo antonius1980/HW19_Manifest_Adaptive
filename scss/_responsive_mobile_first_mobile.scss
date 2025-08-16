@@ -12,29 +12,84 @@
 
 /* Resolutions starting up from $lb-sm: 576px; */
 @media screen and (min-width: $lb-sm) {
+
+	.container {
+		padding-inline: 34px;
+	}
+
 	.heading {
 		&-1 {
 
 		}
-
 		&-2 {
-
+			font-size: 3.3rem;
+			line-height: 1.515em;
+			margin-bottom: 40px;
 		}
+		&-3 {
+			font-size: 2.8rem;
+			margin-bottom: 45px;
+		}
+	}
 
-		&-2 {
+	.top-header {
+		&__container {
 
 		}
 	}
 
-	.container {
-		
+	.logo {
+		&__link {
+
+		}
+		&__text {
+
+		}
+	}
+
+	.main-content {
+		&__container {
+			padding-block: 50px 90px;
+		}
+		&__section {
+		}
+	}
+
+	.content-section {
+		&__heading {
+		}
+		&__img {
+		}
+		&__picture {
+
+		}
+		&__text {
+			font-size: 19px;
+			line-height: 1.685em;
+			margin-bottom: 30px;
+			& + p {
+
+			}
+		}
+		&:last-of-type {
+			
+			& p {
+				& + p {
+				}
+				&:last-of-type {
+				}
+			}
+		}
 	}
 
 	.hero-section {
-
-	}
-
-	.article-heading {
+		&__heading-2 {
+		}
+		&__heading-3 {
+		}
+		&__picture {
+			margin-bottom: 20px;
+		}
 
 	}
 

@@ -2,29 +2,54 @@
 
 /* Resolutions starting up from $lb-lg: 992px; */
 @media screen and (min-width: $lb-lg) {
-	.heading {
-		&-1 {
+
+		.container {
 
 		}
-	}
-	.top-header {
-		&__container {
 
+		.heading {
+			&-1 {
+			}
+			&-2 {
+				font-size: 4.8rem;
+				line-height: 1.33em;
+				margin-bottom: 60px;
+			}
+			&-3 {
+				font-size: 2.8rem;
+				margin-bottom: 45px;
+			}
 		}
-	}
 
-	.main-content {
-		&__container {
-
+		.top-header {
+			&__container {
+				min-height: 100px;
+			}
 		}
-	}
 
-	.hero-section {
-
-		&__container {
-
+		.main-content {
+			&__container {
+				padding-block: 0px 90px;
+				row-gap: 90px;
+			}
 		}
-	}
+
+		.content-section {
+			&__text {
+				font-size: 19px;
+				line-height: 1.685em;
+				margin-bottom: 30px;
+			}
+		}
+
+		.hero-section {
+			& + section {
+				max-width: 570px;
+			}
+			&__picture {
+				margin-bottom: 0px;
+			}
+		}
 
 	.bottom-footer {
 		padding-block: 70px;
